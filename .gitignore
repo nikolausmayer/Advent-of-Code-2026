@@ -1,0 +1,7 @@
+# Vim undo and tmp files
+*~
+*.swp
+
+# AoC requests not to include puzzle inputs
+input.txt
+
